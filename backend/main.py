@@ -41,7 +41,7 @@ app = FastAPI(
 )
 
 # Clean up temporary PDF/image directory on startup
-TMP_DIR = os.path.join(os.path.dirname(__file__), "tmp")
+TMP_DIR = os.path.join("/tmp", "leafcare")
 os.makedirs(TMP_DIR, exist_ok=True)
 for item in os.listdir(TMP_DIR):
     item_path = os.path.join(TMP_DIR, item)
