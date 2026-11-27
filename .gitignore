@@ -1,0 +1,39 @@
+﻿# Environment variables
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache and testing
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backup and generated test files
+*.bak
+backend/test_output.pdf
