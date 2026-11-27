@@ -1,6 +1,6 @@
 # 🌿 LeafCare AI
 
-**[🌐 Live Application](YOUR_DEPLOYED_APPLICATION_URL) 
+Live Application: https://leafcareai-aarthi.vercel.app
 
 LeafCare AI is a deep learning-based web application that analyzes plant leaf images to identify potential diseases, estimate disease severity, explain predictions using Grad-CAM, and provide agricultural treatment recommendations.
 
